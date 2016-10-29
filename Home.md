@@ -1,6 +1,6 @@
 ##Overview
 
-This project consists of some simple toy examples of classifications with Random Forest in Matlab. 
+This project consists of some simple toy examples of classifications with Random Forest classifiers in Matlab. 
 
 The most basic setup consists in the classification of randomly generated clusters in a 2D feature space. So far the implementation allows for the following split types by the internal tree nodes:
 * Axis-aligned splits

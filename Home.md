@@ -13,5 +13,18 @@ Although the classification can be applied to real-world data, the code is not w
 ___
 
 ##Examples
+
+### Example A
+Simple 2D clusters processed with both axis-aligned and random splits, both yielding good results. In both cases, just a single tree was used with a depth of 4 (including the leaf nodes).
 ![](https://github.com/mopladin/ObliqueForest/blob/master/example_images/result_2d_a_aligned.png)
 ![](https://github.com/mopladin/ObliqueForest/blob/master/example_images/result_2d_a_random.png)
+
+### Example B
+Similar setup, with the random projections faring worse than the aligned splits.
+![](https://github.com/mopladin/ObliqueForest/blob/master/example_images/result_2d_b_aligned.png)
+![](https://github.com/mopladin/ObliqueForest/blob/master/example_images/result_2d_b_random.png)
+
+### Example C
+Yet another setup, this time with ten trees in each forest. The probabilities are noticeably more smooth, with the random projections achieving a better result than the axis-aligned splits.
+![](https://github.com/mopladin/ObliqueForest/blob/master/example_images/result_2d_c_aligned.png)
+![](https://github.com/mopladin/ObliqueForest/blob/master/example_images/result_2d_c_random.png)

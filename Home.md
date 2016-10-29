@@ -25,6 +25,6 @@ Similar setup, with the random projections faring worse than the aligned splits.
 ![](https://github.com/mopladin/ObliqueForest/blob/master/example_images/result_2d_b_random.png)
 
 ### Example C
-Yet another setup, this time with ten trees in each forest. The probabilities are noticeably more smooth, with the random projections achieving a better result than the axis-aligned splits.
+Yet another setup, this time with ten trees in each forest. The probabilities are noticeably more smooth, with the random projections achieving a higher accuracy than the axis-aligned splits.
 ![](https://github.com/mopladin/ObliqueForest/blob/master/example_images/result_2d_c_aligned.png)
 ![](https://github.com/mopladin/ObliqueForest/blob/master/example_images/result_2d_c_random.png)
